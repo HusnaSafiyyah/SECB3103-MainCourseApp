@@ -1,0 +1,21 @@
+{
+    "gene": "LAMTOR3",
+    "retrieval_date": "2026-12-15",
+    "sequences": {
+        "human": {
+            "accession": "Q9UHA4",
+            "sequence": "MADDLKRFLYKKLPSVEGLHAIVVSDRDGVPVIKVANDNAPEHALRPGFLSTFALATDQGSKLGLSKNKSIICYYNTYQVVQFNRLPLVVSFIASSSANTGLIVSLEKELAPLFEELRQVVEVS",
+            "length": 124
+        },
+        "bovine": {
+            "accession": "Q17QQ1",
+            "sequence": "MADDLKRFLYKKLPSVEGLHAIVVSDRDGVPVIKVANDNAPEHALRPGFLSTFALATDQGSKLGLSKNKSIICYYNTYQVVQFNRLPLVVSFIASSNANTGLIVSLEKELAPLFEELRQVVEVS",
+            "length": 124
+        },
+        "chicken": {
+            "accession": "Q5ZIP2",
+            "sequence": "MADDLKRFLYKKLPSVEGLHAIVVSDRDGVPVIKVANDNAPEHALRPGFLSTFALATDQGSKLGLSKNKSIICYYNTYQVVQFNRLPLVVSFIASSNANTGLIVSLEKELTPLFEELRQVVEVS",
+            "length": 124
+        }
+    }
+}
